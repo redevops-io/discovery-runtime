@@ -3,7 +3,12 @@
 The release line is `v0.1.x`. `v0.2.0` is reserved for a coordinated milestone with
 `runtime-contracts`.
 
-## Unreleased / 0.1.21 — runtime-contracts pin v0.3.14 -> v0.3.17
+## 0.1.22 — runtime-contracts pin v0.3.17 -> v0.3.18
+
+- Version `0.1.22`: realign `runtime-contracts` pin v0.3.17 -> v0.3.18 (commit `fa5f31a1`), so a consumer that pins `runtime-contracts` v0.3.18
+  can resolve this package. No source change in `discovery_runtime/` other than `__version__`.
+
+## 0.1.21 — runtime-contracts pin v0.3.14 -> v0.3.17
 
 - Version `0.1.21`: realign `runtime-contracts` pin v0.3.14 -> v0.3.17 (tag object `977f5532`, commit `f465e501`), so a consumer that pins
   `runtime-contracts` v0.3.17 can resolve this package. No source change in `discovery_runtime/` other than `__version__`. v0.1.21 has no tag yet.
