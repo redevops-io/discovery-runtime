@@ -3,6 +3,11 @@
 The release line is `v0.1.x`. `v0.2.0` is reserved for a coordinated milestone with
 `runtime-contracts`.
 
+## 0.1.25 — interim runtime-contracts pin (PR #55 commit 45522fe1)
+
+- Version `0.1.25`: moves the interim `runtime-contracts` pin to PR #55 commit `45522fe1` (the reviewed head). No source change in
+  `discovery_runtime/` other than `__version__`.
+
 ## 0.1.24 — interim runtime-contracts pin (PR #55 commit)
 
 - Version `0.1.24`: pins `runtime-contracts` at commit `10e16236` (PR #55, the FactDecision resolution contract; its reported version
