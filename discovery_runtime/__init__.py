@@ -61,7 +61,7 @@ from .learn import (
     challenge,
 )
 
-__version__ = "0.1.23"
+__version__ = "0.1.24"
 
 __all__ = [
     "DiscoveryRuntime",
