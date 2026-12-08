@@ -3,6 +3,11 @@
 The release line is `v0.1.x`. `v0.2.0` is reserved for a coordinated milestone with
 `runtime-contracts`.
 
+## 0.1.31 — runtime-contracts v0.3.20
+
+- Version `0.1.31`: pins `runtime-contracts` at the tag `v0.3.20`, which carries the resolution contract (same code as commit
+  `5e9d5713`). No source change in `discovery_runtime/` other than `__version__`.
+
 ## 0.1.30 — interim runtime-contracts pin (commit 5e9d5713)
 
 - Version `0.1.30`: moves the interim `runtime-contracts` pin to commit `5e9d5713` (the final head Context Runtime pins). No source
