@@ -3,11 +3,7 @@
 The release line is `v0.1.x`. `v0.2.0` is reserved for a coordinated milestone with
 `runtime-contracts`.
 
-## Unreleased / 0.1.21 — CI only
-
-GitHub Actions are pinned to commit SHAs. No runtime behaviour change; no tag is created by this change.
-
-## v0.1.20 — documentation only
+## Unreleased / 0.1.20 — documentation only
 
 Policy-driven docs-only version bump (`tests/test_release_line.py` requires every commit after a tag to declare a new
 version). No runtime behaviour change. v0.1.20 has no tag yet; none is created by this change.
