@@ -3,10 +3,16 @@
 The release line is `v0.1.x`. `v0.2.0` is reserved for a coordinated milestone with
 `runtime-contracts`.
 
-## Unreleased / 0.1.20 — documentation only
+## Unreleased / 0.1.32
+
+Adds delayed attribution and selective transfer diagnostics on master. Tags through 0.1.31
+are already allocated across branches. This source version keeps the existing master
+contract dependency and does not supersede other release branches.
+
+## 0.1.20 — documentation only
 
 Policy-driven docs-only version bump (`tests/test_release_line.py` requires every commit after a tag to declare a new
-version). No runtime behaviour change. v0.1.20 has no tag yet; none is created by this change.
+version). No runtime behaviour change. 
 
 - Docs: README leads with what the package does; release history moved to `docs/release-history.md`; STATUS/CONTRIBUTING/SECURITY added.
 
